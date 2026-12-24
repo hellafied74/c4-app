@@ -5,20 +5,28 @@
 <title>C4 privacy policy</title>
 <body style="font:16px/1.6 system-ui,sans-serif;max-width:40em;margin:2em auto;padding:0 1em">
 <h1>C4 privacy policy</h1>
-<p>Last updated 22 December 2026.</p>
-<p>C4 is a personal desktop app used by its owner for the owner's own YouTube channels. It uses YouTube API Services.</p>
+<p>Last updated 24 December 2026.</p>
+<p>C4 is a personal desktop app used by its owner for the owner's own YouTube channels and Facebook Pages. It uses YouTube API Services and Meta's Graph API.</p>
 <h2>What C4 accesses</h2>
 <ul>
 <li>Channel and video details and YouTube Analytics statistics, including estimated earnings, read only. Earnings are not sent to any AI. If the owner adds a Google API key, public comments on the owner's channels, including commenter names, are read and stored on the owner's computer for up to 90 days. They are not sent to any AI.</li>
 <li>Permission to upload videos, only for channels where the owner grants it. C4 does not edit or delete existing videos.</li>
+<li>Captions of the owner's own videos, only when the owner asks. Google's permission for this also allows editing and deleting; C4 only reads captions and does not save that sign-in. Transcripts stay on the owner's computer and are not sent to any AI.</li>
+<li>Facebook, only if the owner connects it: the names and ID numbers of the Pages the owner chooses, and permission to post to them. C4 posts a video, with its title and description, only after the owner confirms it. C4 does not read posts, comments, messages or followers, and does not edit or delete anything on Facebook.</li>
 </ul>
 <h2>Where it is kept</h2>
-<p>The data and sign-in tokens are stored on the owner's computer. Sign-in tokens are encrypted. C4 has no server of its own.</p>
+<p>The data and sign-in tokens are stored on the owner's computer. Sign-in tokens, including Facebook Page sign-ins, are encrypted. The Meta app secret is used to sign in and is not saved. C4 has no server of its own.</p>
+<p>C4 copies its database once a day to backup folders on the owner's own drives and keeps the newest seven copies, so data can remain in a backup for about a week after it is removed from C4. The copies include any API keys the owner added, encrypted. They do not include sign-in tokens.</p>
 <h2>Who it is shared with</h2>
-<p>Data is not sold or used for advertising. When the owner uses the AI features, video titles, statistics, channel descriptions and the owner's notes may be sent to Anthropic (Claude API) to write suggestions, or stay on the computer if a local model is used. When the owner asks for product research, the product name is sent to public search sites through a search program on the owner's computer, and the pages found are read. Company contacts, deals and dates the owner types in stay on the owner's computer. A product's name is sent out only when the owner asks for product research on it. Videos and their details are sent to YouTube when the owner uploads.</p>
-<h2>Removing access</h2>
-<p>Access can be revoked at any time on the <a href="https://myaccount.google.com/permissions">Google account permissions page</a>. Deleting C4's data folder removes the stored data.</p>
-<p>See also the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>Data is not sold or used for advertising. When the owner uses the AI features, video titles, statistics, channel descriptions and the owner's notes may be sent to Anthropic (Claude API) to write suggestions, or stay on the computer if a local model is used. When the owner asks for product research, the product name is sent to public search sites through a search program on the owner's computer, and the pages found are read. Company contacts, deals and dates the owner types in stay on the owner's computer. A product's name is sent out only when the owner asks for product research on it. Videos and their details are sent to YouTube or Facebook when the owner uploads or posts them. Data from Facebook is not sent to any AI.</p>
+<h2 id="delete">Removing access and deleting data</h2>
+<ul>
+<li>YouTube: revoke access at any time on the <a href="https://myaccount.google.com/permissions">Google account permissions page</a>.</li>
+<li>Facebook: press Disconnect under Facebook on C4's Upload tab to delete the stored Page sign-ins, then remove C4 under <a href="https://www.facebook.com/settings?tab=business_tools">Business integrations</a> in your Facebook settings.</li>
+<li>Stored data: close C4, then delete its data folder and its backup folders.</li>
+</ul>
+<p>C4 is used only by its owner and holds no accounts for anyone else. Anyone with a question about data, or wanting it deleted, can use the contact below.</p>
+<p>See also the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>.</p>
 <h2>Contact</h2>
 <p>Open an issue on the repository that hosts this page.</p>
 <p><a href="index.html">Back</a></p>
